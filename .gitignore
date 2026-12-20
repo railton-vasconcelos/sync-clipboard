@@ -11,3 +11,7 @@ __pycache__/
 *.py[cod]
 .venv/
 *.log
+
+# Binários distribuídos via GitHub Releases
+arquivos/*.apk
+arquivos/*.zip
